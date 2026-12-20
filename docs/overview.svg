@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" aria-labelledby="t d">
+<title id="t">Two workers claim the same goal.</title><desc id="d">Worker A holds the index task. Worker B waits. Search becomes available after the index completes.</desc>
+<style>
+.flow{stroke-dasharray:8 34;animation:trace 1.9s linear infinite}
+.beat{animation:beat 2.8s ease-in-out infinite}
+.late{animation:beat 2.8s 1.4s ease-in-out infinite}
+.scan{animation:scan 7s ease-in-out infinite}
+@keyframes trace{to{stroke-dashoffset:-42}}
+@keyframes beat{0%,100%{opacity:1}50%{opacity:.28}}
+@keyframes scan{0%,10%{transform:translateX(0)}90%,100%{transform:translateX(684px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.scan{opacity:0}}
+</style>
+<defs><pattern id="grid" width="21" height="21" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#31425b"/></pattern></defs>
+<rect x="1" y="1" width="958" height="358" rx="22" fill="#0d1420" stroke="#314256"/>
+<rect x="1" y="1" width="958" height="358" rx="22" fill="url(#grid)" stroke="none"/>
+<circle cx="46" cy="38" r="6" fill="#bdacff" class="beat"/>
+<text x="62" y="44" font-family="monospace" font-size="17" font-weight="600" fill="#bdacff" text-anchor="start">SHARED WORKTREE QUEUE</text>
+<text x="39" y="89" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="700" fill="#f4f7ff" text-anchor="start">Two workers claim the same goal.</text>
+<path d="M239 160H277V216H326 M239 271H277V216 M620 216H673" fill="none" stroke="#314256" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" class=""/>
+<path d="M239 160H277V216H326 M239 271H277V216 M620 216H673" fill="none" stroke="#bdacff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" class="flow"/>
+<rect x="40" y="124" width="200" height="72" rx="14" fill="#162233" stroke="#314256"/>
+<circle cx="66" cy="160" r="6" fill="#70dfbc" class=""/>
+<text x="87" y="168" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="500" fill="#f4f7ff" text-anchor="start">Worker A</text>
+<rect x="40" y="235" width="200" height="72" rx="14" fill="#162233" stroke="#314256"/>
+<circle cx="66" cy="271" r="6" fill="#ffc083" class=""/>
+<text x="87" y="279" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="500" fill="#f4f7ff" text-anchor="start">Worker B</text>
+<rect x="324" y="147" width="299" height="138" rx="14" fill="#162233" stroke="#314256"/>
+<text x="344" y="181" font-family="monospace" font-size="17" font-weight="600" fill="#70dfbc" text-anchor="start">01   CLAIMED</text>
+<text x="344" y="224" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" fill="#f4f7ff" text-anchor="start">Build the index</text>
+<text x="344" y="258" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="500" fill="#aabbd1" text-anchor="start">Held by worker A</text>
+<rect x="672" y="147" width="248" height="138" rx="14" fill="#162233" stroke="#314256"/>
+<text x="692" y="181" font-family="monospace" font-size="17" font-weight="600" fill="#ffc083" text-anchor="start">02   WAITING</text>
+<text x="692" y="224" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" fill="#f4f7ff" text-anchor="start">Connect search</text>
+<text x="692" y="258" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="500" fill="#aabbd1" text-anchor="start">Needs goal 01</text>
+<text x="40" y="331" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="500" fill="#aabbd1" text-anchor="start">A second claim waits for the first worker to release or complete the goal.</text>
+</svg>
