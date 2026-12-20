@@ -1,0 +1,18 @@
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.p8
+*.log
+.DS_Store
+node_modules/
+__pycache__/
+.venv/
+.test-*/
+x-*
+.claude/
+
+# Local project instructions
+/AGENTS.md
+/CLAUDE.md
